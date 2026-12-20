@@ -1,0 +1,48 @@
+name: 译文反馈
+description: 报告错译、漏译、错别字、术语或说话人标记问题。
+title: "【译文】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本页内容会公开显示。请勿在标题中透露剧情，也不要上传存档、成人画面或个人信息。
+        涉及剧透或不便公开的材料，请发至 **pawvexel404@gmail.com**。
+  - type: input
+    id: version
+    attributes:
+      label: 汉化版本
+      description: 可在「关于 → 汉化说明」中查看。
+      placeholder: 例如 1.01-r1
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: 出现问题时的语言模式
+      options:
+        - 简体中文
+        - 繁体中文
+        - 英文原文
+        - 简英对照
+        - 繁英对照
+        - 不确定或还未进入游戏
+  - type: input
+    id: scene
+    attributes:
+      label: 所在位置
+      description: 路线、日期、番外篇名或界面名称，记得多少写多少。
+      placeholder: 例如 共通线周六、设置页
+  - type: textarea
+    id: text
+    attributes:
+      label: 相关原句或界面文字
+      description: 请摘录能定位问题的一两句话。对照模式下可以一并附上英文。
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题说明
+      description: 请说明哪里有误。若有建议译法或上下文依据，也可一并写下。
+    validations:
+      required: true
